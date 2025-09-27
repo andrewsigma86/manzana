@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recolector de Manzanas</title>
+    <link rel="stylesheet" href="manzana.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-info">
+            <div class="score">Puntos: <span id="score">0</span></div>
+            <div class="lives">Vidas: <span id="lives">3</span></div>
+        </div>
+        
+        <div class="background">
+            <div class="house"></div>
+            <div class="tree"></div>
+            <div class="grass"></div>
+        </div>
+        
+        <div class="boy" id="boy"></div>
+        
+        <div class="start-screen" id="startScreen">
+            <h1>Recolector de Manzanas</h1>
+            <p>¡Ayuda al niño a recoger las manzanas antes de que caigan al suelo!</p>
+            <button id="startButton">Comenzar Juego</button>
+        </div>
+        
+        <div class="game-over" id="gameOver">
+            <h2>¡Juego Terminado!</h2>
+            <p>Puntuación final: <span id="finalScore">0</span></p>
+            <button id="restartButton">Jugar de Nuevo</button>
+        </div>
+        
+        <div class="instructions">
+           
+        </div>
+        
+        <div class="mobile-controls">
+            <button id="leftButton" class="control-button">←</button>
+            <button id="rightButton" class="control-button">→</button>
+        </div>
+    </div>
+
+    <script src="manzana.js"></script>
+</body>
+</html>
